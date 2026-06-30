@@ -93,44 +93,6 @@ const Home = () => {
   return (
     <div className="bg-gray-950 text-white min-h-screen">
       {/* ================= HEADER ================= */}
-      <header className="fixed top-0 left-0 w-full z-50 bg-black/70 backdrop-blur-md border-b border-gray-800">
-        <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-          {/* Logo */}
-          <h1 className="text-3xl font-bold text-red-600 cursor-pointer">
-            MovieFlix
-          </h1>
-
-          {/* Navigation */}
-          <nav className="hidden md:flex items-center gap-8 font-medium">
-            <a href="#" className="hover:text-red-500 transition">
-              Home
-            </a>
-            <a href="#" className="hover:text-red-500 transition">
-              Movies
-            </a>
-            <a href="#" className="hover:text-red-500 transition">
-              TV Shows
-            </a>
-            <a href="#" className="hover:text-red-500 transition">
-              Trending
-            </a>
-            <a href="#" className="hover:text-red-500 transition">
-              My List
-            </a>
-          </nav>
-
-          {/* Right */}
-          <div className="flex items-center gap-5">
-            <FaSearch className="cursor-pointer hover:text-red-500" size={20} />
-
-            <button className="hidden md:block bg-red-600 hover:bg-red-700 px-5 py-2 rounded-lg font-semibold transition">
-              Sign In
-            </button>
-
-            <FaBars className="md:hidden cursor-pointer" size={24} />
-          </div>
-        </div>
-      </header>
 
       {/* ================= HERO ================= */}
       <section
@@ -242,88 +204,6 @@ const Home = () => {
       </section>
 
       {/* ================= FOOTER ================= */}
-      <footer className="bg-black border-t border-gray-800">
-        <div className="max-w-7xl mx-auto px-6 py-16">
-          <div className="grid md:grid-cols-4 gap-10">
-            {/* Logo */}
-            <div>
-              <h2 className="text-3xl font-bold text-red-600">MovieFlix</h2>
-
-              <p className="mt-4 text-gray-400">
-                Watch unlimited movies and TV shows anytime, anywhere.
-              </p>
-            </div>
-
-            {/* Links */}
-            <div>
-              <h3 className="font-semibold text-xl mb-4">Quick Links</h3>
-
-              <ul className="space-y-2 text-gray-400">
-                <li className="hover:text-red-500 cursor-pointer transition">
-                  Home
-                </li>
-                <li className="hover:text-red-500 cursor-pointer transition">
-                  Movies
-                </li>
-                <li className="hover:text-red-500 cursor-pointer transition">
-                  TV Shows
-                </li>
-                <li className="hover:text-red-500 cursor-pointer transition">
-                  Trending
-                </li>
-              </ul>
-            </div>
-
-            {/* Categories */}
-            <div>
-              <h3 className="font-semibold text-xl mb-4">Categories</h3>
-
-              <ul className="space-y-2 text-gray-400">
-                <li className="hover:text-red-500 cursor-pointer transition">
-                  Action
-                </li>
-                <li className="hover:text-red-500 cursor-pointer transition">
-                  Comedy
-                </li>
-                <li className="hover:text-red-500 cursor-pointer transition">
-                  Adventure
-                </li>
-                <li className="hover:text-red-500 cursor-pointer transition">
-                  Animation
-                </li>
-              </ul>
-            </div>
-
-            {/* Social */}
-            <div>
-              <h3 className="font-semibold text-xl mb-4">Follow Us</h3>
-
-              <div className="flex gap-4">
-                <FaFacebook
-                  className="hover:text-red-500 cursor-pointer transition"
-                  size={24}
-                />
-                <FaInstagram
-                  className="hover:text-red-500 cursor-pointer transition"
-                  size={24}
-                />
-                <FaTwitter
-                  className="hover:text-red-500 cursor-pointer transition"
-                  size={24}
-                />
-                <FaYoutube
-                  className="hover:text-red-500 cursor-pointer transition"
-                  size={24}
-                />
-              </div>
-            </div>
-          </div>
-
-          <div className="border-t border-gray-800 mt-10 pt-6 text-center text-gray-500">
-            © 2026 MovieFlix. All Rights Reserved.
-          </div>
-        </div>
-      </footer>
     </div>
   );
 };
